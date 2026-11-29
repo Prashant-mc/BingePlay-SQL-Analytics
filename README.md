@@ -108,7 +108,7 @@ BingePlay-SQL-Analytics/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/BingePlay-OTT-Analytics.git
+git clone https://github.com/Prashant-mc/BingePlay-SQL-Analytics.git
 ```
 
 ### 2. Navigate to the project directory
