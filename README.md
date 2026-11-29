@@ -1,4 +1,4 @@
-# cd BingePlay-SQL-Analytics
+# BingePlay-SQL-Analytics
 
 **An end-to-end SQL analytics project exploring user engagement, subscription revenue, content performance, and customer churn for a fictional OTT streaming platform.**
 
@@ -114,7 +114,7 @@ git clone https://github.com/Prashant-mc/BingePlay-SQL-Analytics.git
 ### 2. Navigate to the project directory
 
 ```bash
-cd BingePlay-OTT-Analytics
+cd BingePlay-SQL-Analytics
 ```
 
 ### 3. Install Python dependencies
@@ -149,7 +149,7 @@ jupyter notebook
 
 Open:
 
-`notebooks/bingeplay_analysis.ipynb`
+`notebooks/bingeplay_prashanth.ipynb`
 
 Execute the notebook cells to reproduce the analysis.
 
