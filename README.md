@@ -84,7 +84,7 @@ The project uses five relational database tables:
 ## Project Structure
 
 ```text
-BingePlay-OTT-Analytics/
+BingePlay-SQL-Analytics/
 │
 ├── README.md
 ├── .gitignore
@@ -93,9 +93,8 @@ BingePlay-OTT-Analytics/
 │   └── bingeplay_setup.sql
 │
 ├── notebooks/
-│   └── bingeplay_analysis.ipynb
-│
-└── docs/
+│   ├── .gitkeep
+│   └── bingeplay_prashanth.ipynb
 ```
 
 ## Getting Started
