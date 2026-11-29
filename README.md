@@ -1,4 +1,4 @@
-# BingePlay – OTT Streaming Analytics
+# cd BingePlay-SQL-Analytics
 
 **An end-to-end SQL analytics project exploring user engagement, subscription revenue, content performance, and customer churn for a fictional OTT streaming platform.**
 
